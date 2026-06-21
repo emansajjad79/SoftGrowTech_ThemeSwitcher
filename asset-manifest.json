@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SoftGrowTech_ThemeSwitcher/static/css/main.1451a2b6.css",
+    "main.js": "/SoftGrowTech_ThemeSwitcher/static/js/main.3fd14340.js",
+    "static/js/453.258e5d73.chunk.js": "/SoftGrowTech_ThemeSwitcher/static/js/453.258e5d73.chunk.js",
+    "index.html": "/SoftGrowTech_ThemeSwitcher/index.html",
+    "main.1451a2b6.css.map": "/SoftGrowTech_ThemeSwitcher/static/css/main.1451a2b6.css.map",
+    "main.3fd14340.js.map": "/SoftGrowTech_ThemeSwitcher/static/js/main.3fd14340.js.map",
+    "453.258e5d73.chunk.js.map": "/SoftGrowTech_ThemeSwitcher/static/js/453.258e5d73.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1451a2b6.css",
+    "static/js/main.3fd14340.js"
+  ]
+}
